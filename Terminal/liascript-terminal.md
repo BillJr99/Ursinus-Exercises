@@ -12,7 +12,7 @@ link:   https://cdn.jsdelivr.net/gh/BillJr99/Ursinus-Boilerplate-Assets@main/css
 
 # Working in the Terminal
 
-Most professional software work happens in a terminal: you type a command, the computer runs it, and you read what comes back. This activity walks you through the commands you will use every week. Each part has a short explanation, something to try, and a check for understanding. Open a terminal beside this page and type every command yourself. Typing it is how it sticks.
+Most professional software work happens in a terminal: you type a command, the computer runs it, and you read what comes back. This activity walks you through the commands you will use every week. Each part has a short explanation, something to try, and a check for understanding. Open a terminal beside this page and type every command yourself; typing them is how you remember them.
 
 **What you will be able to do**
 
@@ -118,7 +118,7 @@ The middle three characters, `r--`, give the group read access. The last three, 
 
 ## Discuss
 
-Small tools that each do one job become powerful when you connect them.
+Each small tool does one job. What can you do when you connect several of them?
 
 ## Do
 
@@ -188,7 +188,7 @@ child sees: hello
 
 A variable you set is private to this terminal until you `export` it, which hands a copy to the programs you start. `env` lists all of them.
 
-`PATH` is the most important one: a colon-separated list of folders the terminal searches when you type a command name.
+The one you will use most is `PATH`: a colon-separated list of folders the terminal searches when you type a command name.
 
 ```bash
 $ echo $PATH
@@ -335,7 +335,7 @@ Press `/` to search, `n` for the next match, and `q` to quit. Most commands also
 
 # Wrap-Up
 
-You can now find your way around, read permissions, connect commands, set variables, edit a file anywhere, and save work with git. Practice is what makes it fast: use the terminal for one thing every day this week.
+You can now find your way around, read permissions, connect commands, set variables, edit a file anywhere, and save work with git. Use the terminal for one thing every day this week, and it will get faster with practice.
 
 **Check yourself.** Without looking back, write the command for each of these on paper, then check this page.
 
