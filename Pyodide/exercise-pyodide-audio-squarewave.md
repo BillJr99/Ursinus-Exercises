@@ -11,11 +11,11 @@ canvashalftries: 5
 info:
   comments: "true"
   points: 1.5
-  instructions: "<p>Create a 660hz cosine-based square wave at a which occupies a half of a second, sampled at 44100 samples per second.  To do this, create a 660hz cosine wave, then feed it as an argument to the <code>np.sign</code> function</p><p>Below is an image of the first 400 samples of the square wave you're shooting for</p><img src = \"../../images/SquareWave.svg\">"
+  instructions: "<p>Create a 660 Hz square wave that lasts half a second. Sample a 660 Hz cosine wave at 44,100 samples per second, then pass the samples to <code>np.sign</code>.</p><p>Compare your first 400 samples with the plot below.</p><img src='https://www.billmongan.com/Ursinus-WebIDE/images/SquareWave.svg' alt='The first 400 samples alternate between 1 and -1, starting at 1.'>"
   packages: "numpy"
   goals:
-    - To use numpy operations to create audio
-    - To apply formulate for creating sinusoids and related functions
+    - Use NumPy to create audio
+    - Turn a cosine wave into a square wave
     
 processor:  
   correctfeedback: "Correct!!" 
