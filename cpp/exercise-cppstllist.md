@@ -88,5 +88,5 @@ files:
             }
             return 0;
         }
-openFilesOnLoad: ["driver.cpp", "student.cpp"]        
+openFilesOnLoad: ["main.cpp", "student.cpp"]
 ---

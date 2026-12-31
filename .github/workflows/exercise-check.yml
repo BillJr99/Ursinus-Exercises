@@ -30,3 +30,11 @@ jobs:
           if ET.parse(sys.argv[1]).getroot().tag != "{http://www.w3.org/2000/svg}svg":
               sys.exit("Expected an SVG plot")
           PY
+      - name: Check the files opened by the C++ list exercise
+        run: |
+          ruby -ryaml <<'RUBY'
+          page = YAML.safe_load(File.read("cpp/exercise-cppstllist.md").split(/^---\s*$/, 3).fetch(1))
+          files = page.fetch("files").map { |file| file.fetch("filename") }
+          missing = page.fetch("openFilesOnLoad") - files
+          abort "Unknown startup files" unless missing.empty?
+          RUBY
